@@ -13,14 +13,17 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
-  "/images/mysql.webp",
-  "/images/typescript.webp",
+  "/images/kotlin.svg",
+  "/images/java.svg",
+  "/images/flutter.svg",
+  "/images/html5.svg",
+  "/images/css3.svg",
   "/images/javascript.webp",
+  "/images/react.webp",
+  "/images/vite.svg",
+  "/images/threejs.svg",
+  "/images/gsap.svg",
+  "/images/tailwindcss.svg",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 

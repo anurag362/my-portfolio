@@ -43,14 +43,14 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          <img src="/images/logo (2).png" alt="Logo" style={{ height: "60px", objectFit: "contain" }} />
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:anuragdev80@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          anuragdev80@gmail.com
         </a>
         <ul>
           <li>

@@ -50,7 +50,7 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          <img src="/images/logo (2).png" alt="Logo" style={{ height: "60px", objectFit: "contain" }} />
+          <img src="/images/logo_optimized.png" alt="Logo" style={{ height: "60px", objectFit: "contain" }} />
         </a>
         <a
           href="mailto:anuragdev80@gmail.com"
